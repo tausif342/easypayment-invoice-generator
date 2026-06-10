@@ -1,0 +1,56 @@
+{
+  "name": "@easypayment/invoice-generator",
+  "version": "1.0.0",
+  "description": "Production-ready invoice generator for Easy Payment Gateway with PDF generation, email sending, recurring invoices, and multiple templates",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/**/*",
+    "src/templates/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint src/**/*.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "invoice",
+    "payment",
+    "easy-payment",
+    "pdf",
+    "email",
+    "billing",
+    "bdt",
+    "usd",
+    "bangladesh",
+    "invoice-generator",
+    "recurring"
+  ],
+  "author": "Easy Payment <dev@easypayment.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/easypayment/invoice-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/easypayment/invoice-generator/issues"
+  },
+  "homepage": "https://github.com/easypayment/invoice-generator#readme",
+  "dependencies": {
+    "pdfkit": "^0.15.0",
+    "nodemailer": "^6.9.13",
+    "ejs": "^3.1.10"
+  },
+  "devDependencies": {
+    "@types/pdfkit": "^0.13.4",
+    "@types/nodemailer": "^6.4.15",
+    "@types/ejs": "^3.1.5",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
